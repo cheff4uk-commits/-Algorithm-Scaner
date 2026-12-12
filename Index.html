@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NIS2Check — Проверь готовность к NIS2</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a class="logo" href="#">NIS2<span>CHECK</span></a>
+<nav><a href="#scanner">Сканер</a><a href="#news">Новости</a><a href="#laws">Законы</a><a href="#services">Услуги</a></nav>
+<div class="lang"><button onclick="setLang('pt')">PT</button><button class="active" onclick="setLang('ru')">RU</button><button onclick="setLang('en')">EN</button><button onclick="setLang('de')">DE</button></div>
+</header>
+<main>
+<section class="hero" id="scanner">
+<p class="eyebrow">DECRETO-LEI 125/2025 • ПОРТУГАЛИЯ И ЕС • NIS2</p>
+<h1>Проверь, готов ли твой бизнес к NIS2</h1>
+<p class="sub">Публичная проверка домена. Отчёт для директора + техническое задание для IT.</p>
+<form class="scanbox" onsubmit="fakeScan(event)">
+<input id="domain" placeholder="впишите ваш домен...  например: empresa.pt" required>
+<button type="submit">SCAN →</button>
+</form>
+<p class="hint">1 бесплатный скан в сутки. Без регистрации. • Мы не взламываем, только публичные проверки.</p>
+<div id="result" class="result hidden">
+<div><b>Оценка:</b> <span class="grade">C</span></div>
+<p><b>Для директора:</b> Есть риски по почте и шифрованию. Это может повлиять на соответствие NIS2.</p>
+<p><b>Для IT:</b> Проверить DMARC, TLS, заголовки безопасности. Полный PDF — после регистрации.</p>
+</div>
+</section>
+<section id="news"><h2>Новости и обновления по законам</h2><div class="cards">
+<article><span>PT • CNCS</span><h3>Decreto-Lei 125/2025 вступил в силу</h3><p>Что обязаны сделать компании в Португалии прямо сейчас.</p></article>
+<article><span>EU • ENISA</span><h3>NIS2: новые требования к отчетности об инцидентах</h3><p>Сроки, формат и ответственность руководства.</p></article>
+<article><span>DE • BSI</span><h3>Германия усиливает проверки поставщиков</h3><p>Что это значит для компаний, работающих с DE-клиентами.</p></article>
+</div></section>
+<section id="chat"><h2>Общий чат</h2><p>Задавай вопросы по NIS2, делись опытом. Модерация включена.</p><div class="chatbox"><p><b>Ana, Lisboa:</b> Кто уже регистрировался в CNCS?</p><p><b>Marco, Porto:</b> Мы прошли, могу подсказать по документам.</p><input placeholder="Написать в чат... (после регистрации)"></div></section>
+<section id="laws"><h2>Законы</h2><p>NIS2 • Decreto-Lei 125/2025 (PT) • GDPR • DORA • CRA</p></section>
+<section id="services"><h2>Услуги</h2><p>Скан • Мониторинг • Пакет документов под NIS2 • Консультация</p></section>
+</main>
+<footer>© NIS2Check • Termos • Privacidade • Это техническая оценка, а не юридическое заключение о полном соответствии NIS2.</footer>
+<script src="script.js"></script>
+</body></html>
