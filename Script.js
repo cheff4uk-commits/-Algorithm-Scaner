@@ -1,2 +1,0 @@
-function fakeScan(e){e.preventDefault();const d=document.getElementById('domain').value;document.getElementById('result').classList.remove('hidden');document.getElementById('result').scrollIntoView({behavior:'smooth'});}
-function setLang(l){document.querySelectorAll('.lang button').forEach(b=>b.classList.remove('active'));event.target.classList.add('active');alert('Язык переключён на: '+l+' — в полной версии новости и тексты будут подгружаться для этой страны.');}
